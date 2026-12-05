@@ -20,7 +20,7 @@ To avoid disadvantaging recent campaigns, only campaigns with a **complete 60-da
 | 60 days | 67 | 9,523 | 1,457 | 15.30% |
 
 ## Channel performance changes when the outcome changes
-![Figure 5. Channel performance changes when success is measured beyond immediate response](../assets/original/05-outreach.png)
+![Figure 5. Channel performance changes when success is measured beyond immediate response](../assets/05-outreach.png)
 
 The strongest channel depends on the management objective:
 
