@@ -37,7 +37,7 @@ flowchart TD
 
 ### 01 | Is slow activation the main problem?
 
-![Activation delay distribution](assets/original/01-activation.png)
+![Activation delay distribution](assets/01-activation.png)
 
 | Activation speed | Repeat-service rate among service-record users |
 | --- | ---: |
@@ -49,7 +49,7 @@ flowchart TD
 
 ### 02 | How do users move through services?
 
-![Service activity and recorded value by service type](assets/original/02-service-mix.png)
+![Service activity and recorded value by service type](assets/02-service-mix.png)
 
 **Insight → decision:** Telehealth accounts for 52.1% of recorded value but 29.2% of activity. Only 19.7% of repeat users used the same service type for their first two recorded services. Manage the connected service journey, not isolated service funnels. Recorded fees are not profit.
 
@@ -63,13 +63,13 @@ Rather than assume a fixed churn cutoff, I used 2,507 observed inter-service int
 | :---: | :---: | :---: |
 | Typical return | Prolonged inactivity benchmark | Extended inactivity benchmark |
 
-![Distribution of registered users by lifecycle segment](assets/original/03-lifecycle.png)
+![Distribution of registered users by lifecycle segment](assets/03-lifecycle.png)
 
 **Insight → decision:** 1,650 users exceed P75 — 49.8% of users with known service dates (45.9% of all registered users). Prioritise timely retention interventions before prolonged inactivity; inactivity is not confirmed churn.
 
 ### 04 | Who should be re-engaged, and how?
 
-![Three actionable reactivation groups](assets/original/04-reactivation.png)
+![Three actionable reactivation groups](assets/04-reactivation.png)
 
 | Priority group | Proposed intervention |
 | --- | --- |
@@ -83,7 +83,7 @@ Rather than assume a fixed churn cutoff, I used 2,507 observed inter-service int
 
 ### 05 | Which outreach channels create meaningful participation?
 
-![Campaign response, 60-day uptake and cost comparison](assets/original/05-outreach.png)
+![Campaign response, 60-day uptake and cost comparison](assets/05-outreach.png)
 
 | Decision objective | Observed leader |
 | --- | --- |
@@ -97,7 +97,7 @@ Rather than assume a fixed churn cutoff, I used 2,507 observed inter-service int
 
 ### 06 | Can the strategy support equitable access?
 
-![Participation and engagement outcomes by age and employment status](assets/original/06-equity.png)
+![Participation and engagement outcomes by age and employment status](assets/06-equity.png)
 
 **Insight → decision:** Outcomes vary across groups: 60-day uptake is 7.24% for users aged 65+ versus 16.79% for ages 25–34. The 65+ group has only 54 registered users, so differences require caution. Monitor access and participation by group, use consent-based behavioural targeting and avoid inferring individual health needs from demographics.
 
