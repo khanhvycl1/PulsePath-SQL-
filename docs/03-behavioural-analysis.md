@@ -5,7 +5,7 @@
 Is slow activation the main engagement problem, or does the larger issue emerge later in the service journey?
 
 ## Activation delay exists — but it is not the main continuity driver
-![Figure 1. Activation delays reveal a meaningful long tail](../assets/original/01-activation.png)
+![Figure 1. Activation delays reveal a meaningful long tail](../assets/01-activation.png)
 
 Among **3,024 recorded app purchasers**, the median time from installation to first purchase is **29 days**. A meaningful minority activate slowly: **51.8%** activate within 30 days, **32.9%** between 31 and 60 days, and **15.2%** after 60 days.
 
@@ -14,7 +14,7 @@ However, slower activation does **not** consistently correspond to weaker later 
 **Decision:** activation friction should be monitored, but it should not be treated as the principal business problem without further evidence.
 
 ## The service mix reveals different roles across the journey
-![Figure 2. Service volume and recorded value reveal different roles across the service mix](../assets/original/02-service-mix.png)
+![Figure 2. Service volume and recorded value reveal different roles across the service mix](../assets/02-service-mix.png)
 
 Service activity and recorded fee value are not interchangeable. **Telehealth Consultation** contributes **29.2%** of recorded activity but **52.1%** of recorded value, while **Preventive Screening** and **Subscription Benefit** contribute more activity than value. These figures support the view that different services play different roles in the portfolio.
 
