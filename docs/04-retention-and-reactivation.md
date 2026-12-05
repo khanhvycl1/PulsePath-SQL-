@@ -13,7 +13,7 @@ Rather than assume a fixed churn cutoff, the analysis uses **2,507 observed inte
 
 These benchmarks create a practical lifecycle structure for monitoring and intervention.
 
-![Figure 3. Most users fall outside the recent-activity window](../assets/original/03-lifecycle.png)
+![Figure 3. Most users fall outside the recent-activity window](../assets/03-lifecycle.png)
 
 The resulting lifecycle segmentation shows:
 
@@ -26,7 +26,7 @@ The resulting lifecycle segmentation shows:
 In total, **1,650 users with known service dates exceed the P75 threshold** — **49.8%** of users with known service dates. This indicates substantial continuity risk, not confirmed churn.
 
 ## Reactivation opportunities are not all the same
-![Figure 4. Reactivation opportunities require different strategies across three actionable user groups](../assets/original/04-reactivation.png)
+![Figure 4. Reactivation opportunities require different strategies across three actionable user groups](../assets/04-reactivation.png)
 
 Three practical priority groups were identified using transparent rules:
 
