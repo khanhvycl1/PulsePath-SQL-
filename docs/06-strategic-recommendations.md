@@ -5,7 +5,7 @@
 How should PulsePath translate the findings into a 2027 engagement strategy that is measurable, practical and responsible?
 
 ## Equity and access must remain visible
-![Figure 6. Engagement outcomes vary across selected user groups](../assets/original/06-equity.png)
+![Figure 6. Engagement outcomes vary across selected user groups](../assets/06-equity.png)
 
 The descriptive comparison shows that engagement outcomes vary across age and employment groups:
 
